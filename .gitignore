@@ -1,0 +1,29 @@
+# Claude Code local settings
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporary files
+*.tmp
+nul
+
+# Resume backups (old format)
+resume_backup_*.yaml
+
+# Resume version files (rolling backups)
+resume.v1.yaml
+resume.v2.yaml
+resume.v3.yaml
+*.v1.yaml
+*.v2.yaml
+*.v3.yaml
+
+# PDF files
+*.pdf
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec.bak

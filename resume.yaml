@@ -1,0 +1,144 @@
+personal:
+  name: John Doe
+  headline: Software Engineer | Full Stack Developer | Cloud Enthusiast
+  email: john.doe@example.com
+  phone: +1 555-123-4567
+  location: San Francisco, CA
+  linkedin: https://linkedin.com/in/johndoe
+  github: https://github.com/johndoe
+
+summary: >
+  Experienced software engineer with 5+ years building scalable web applications
+  and cloud-native solutions. Passionate about clean code, user experience, and
+  continuous learning. Proven track record of delivering high-quality software
+  in agile environments across fintech, healthcare, and e-commerce domains.
+
+skills:
+  languages:
+    - Python
+    - JavaScript
+    - TypeScript
+    - Go
+  frameworks:
+    - React
+    - Node.js
+    - Django
+    - FastAPI
+  databases:
+    - PostgreSQL
+    - MongoDB
+    - Redis
+  cloud_and_devops:
+    - AWS (EC2, S3, Lambda)
+    - Docker
+    - Kubernetes
+    - CI/CD (GitHub Actions)
+  tools:
+    - Git
+    - Linux
+    - REST APIs
+    - GraphQL
+  _categories:
+    languages: Programming Languages
+    frameworks: Frameworks & Libraries
+    databases: Databases
+    cloud_and_devops: Cloud & DevOps
+    tools: Tools & Technologies
+
+experience:
+  - company: Tech Startup Inc.
+    role: Senior Software Engineer
+    location: San Francisco, CA
+    start_date: 2022-01
+    end_date: Present
+    client: ''
+    highlights:
+      - Led development of microservices architecture serving 1M+ daily active users.
+      - Reduced API response times by 40% through database optimization and caching strategies.
+      - Mentored team of 4 junior developers and established code review best practices.
+      - Implemented CI/CD pipelines reducing deployment time from hours to minutes.
+
+  - company: Digital Agency LLC
+    role: Software Engineer
+    location: New York, NY
+    start_date: 2019-06
+    end_date: 2021-12
+    client: ''
+    highlights:
+      - Built full-stack web applications for Fortune 500 clients using React and Node.js.
+      - Designed and implemented RESTful APIs handling 100K+ requests per day.
+      - Collaborated with UX designers to improve user engagement by 25%.
+      - Migrated legacy systems to cloud infrastructure reducing operational costs by 30%.
+
+  - company: Software Solutions Corp.
+    role: Junior Developer
+    location: Boston, MA
+    start_date: 2018-01
+    end_date: 2019-05
+    client: ''
+    highlights:
+      - Developed internal tools automating manual processes saving 20 hours/week.
+      - Contributed to open-source projects with 500+ GitHub stars.
+      - Participated in agile ceremonies and sprint planning.
+
+projects:
+  - name: Open Source Task Manager
+    role: Creator & Maintainer
+    duration: 2023
+    highlights:
+      - Built a full-featured task management app with React, Node.js, and PostgreSQL.
+      - Implemented real-time collaboration features using WebSockets.
+      - Gained 1,000+ GitHub stars and 50+ contributors.
+
+  - name: E-Commerce Platform
+    role: Lead Developer
+    duration: 2022
+    highlights:
+      - Designed scalable microservices architecture handling $1M+ monthly transactions.
+      - Integrated multiple payment gateways (Stripe, PayPal, Square).
+      - Implemented inventory management and order tracking systems.
+
+  - name: Weather Dashboard
+    role: Solo Developer
+    duration: 2021
+    highlights:
+      - Created responsive weather application using React and OpenWeather API.
+      - Implemented location-based forecasts and historical data visualization.
+      - Deployed on AWS with auto-scaling for high availability.
+
+education:
+  - institution: State University
+    degree: Bachelor of Science
+    field: Computer Science
+    location: Boston, MA
+    year: '2018'
+    coursework:
+      - Data Structures & Algorithms
+      - Database Systems
+      - Software Engineering
+      - Machine Learning
+      - Operating Systems
+
+certifications:
+  - name: AWS Solutions Architect Associate
+    issuer: Amazon Web Services
+    year: '2023'
+  - name: Professional Scrum Master I
+    issuer: Scrum.org
+    year: '2022'
+
+settings:
+  theme: professional_blue
+  colors:
+    primary: '#1e3c72'
+    text: '#323232'
+    secondary: '#787878'
+  fonts:
+    name_size: 22
+    header_size: 11
+    body_size: 9
+    small_size: 8
+  layout:
+    header_align: center
+    section_style: uppercase
+    margins: normal
